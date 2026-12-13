@@ -27,4 +27,8 @@ Vite and transitive dependencies retain their package licenses in node_modules. 
 
 ## Original assets
 
-Eight small winter illustrations are drawn at runtime by this project's canvas code. No private photos or third-party music are bundled. Imported media remains the user's responsibility and stays in browser storage.
+Three small winter illustrations are drawn at runtime by this project's canvas code. No private photos or third-party music are bundled. Imported media remains the user's responsibility and stays in browser storage.
+
+## HEIC support
+
+Unmodified heic-to 1.6.7 (LGPL-3.0), separately replaceable module heic-to-1.6.7.js. License: heic-to-LGPL.txt and GPL-3.0.txt. Source and build scripts: https://registry.npmjs.org/heic-to/-/heic-to-1.6.7.tgz and https://github.com/hoppergee/heic-to . Includes libheif https://github.com/strukturag/libheif .
